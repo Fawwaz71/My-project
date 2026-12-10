@@ -1,0 +1,935 @@
+fileFormatVersion: 2
+guid: 50440bf71282344478ae42b4141beab7
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Scenes\Model\baked.bin
+    assetPath: Assets\Scenes\Model\baked.bin
+  - type: 1
+    originalUri: Baked\Chair1_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair1_diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair1_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: model\model\transparent-mesh-wire-6.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Clock_Emission.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Clock_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Clock_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Clock_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair1_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair1_diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair1_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_normal.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_diffuseOriginal.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Board_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Board_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Board_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\WallDoor_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\WallDoor_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table3_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table3_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table3_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Wall_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Wall_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Button_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Button_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Roof_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Roof_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\wallpaper_normal.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\wallpaper_diffuseOriginal.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\wallpaper_height.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Baked\PC_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\PC_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\PC_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Downloads\Mobile Devices\IMG_20261123_150321.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: model\model\YS97.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Chair2_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: model\model\transparent-mesh-wire-6.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_Top_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_Top_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Floor_Main_Top_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Project\Blender\textures\photo-ground-texture-pattern.jpg
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Texture Front_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Texture Front_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Projector_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Projector_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Projector_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Program Files (x86)\Steam\steamapps\common\Blender
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table1_Rough.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Normal.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Diffuse.png
+    assetPath: 
+  - type: 1
+    originalUri: Baked\Table2_Rough.png
+    assetPath: 
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_emissive_strength
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_Normal.png
+    - Baked\Chair1_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_diffuse.png
+    - Baked\Chair1_diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_Rough.png
+    - Baked\Chair1_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_Normal.png
+    - Baked\Chair2_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_diffuse.png
+    - Baked\Chair2_diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_Rough.png
+    - Baked\Chair2_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at model\model\transparent-mesh-wire-6.png
+    - model\model\transparent-mesh-wire-6.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Clock_Emission.png
+    - Baked\Clock_Emission.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Clock_Normal.png
+    - Baked\Clock_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Clock_Diffuse.png
+    - Baked\Clock_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Clock_Rough.png
+    - Baked\Clock_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_Normal.png
+    - Baked\Chair1_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_diffuse.png
+    - Baked\Chair1_diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair1_Rough.png
+    - Baked\Chair1_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_normal.jpg
+    - Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_normal.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_diffuseOriginal.jpg
+    - Downloads\Mobile Devices\wallpaper pattern\wallpaper_pattern_diffuseOriginal.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Normal.png
+    - Baked\Table1_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Diffuse.png
+    - Baked\Table1_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Rough.png
+    - Baked\Table1_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Normal.png
+    - Baked\Table2_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Diffuse.png
+    - Baked\Table2_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Rough.png
+    - Baked\Table2_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Board_Normal.png
+    - Baked\Board_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Board_Diffuse.png
+    - Baked\Board_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Board_Rough.png
+    - Baked\Board_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\WallDoor_Diffuse.png
+    - Baked\WallDoor_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\WallDoor_Rough.png
+    - Baked\WallDoor_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table3_Normal.png
+    - Baked\Table3_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table3_Diffuse.png
+    - Baked\Table3_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table3_Rough.png
+    - Baked\Table3_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Wall_Diffuse.png
+    - Baked\Wall_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Wall_Rough.png
+    - Baked\Wall_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Button_Diffuse.png
+    - Baked\Button_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Button_Rough.png
+    - Baked\Button_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Roof_Diffuse.png
+    - Baked\Roof_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Roof_Rough.png
+    - Baked\Roof_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\wallpaper_normal.jpg
+    - Downloads\Mobile Devices\wallpaper_normal.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\wallpaper_diffuseOriginal.jpg
+    - Downloads\Mobile Devices\wallpaper_diffuseOriginal.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\wallpaper_height.jpg
+    - Downloads\Mobile Devices\wallpaper_height.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\PC_Normal.png
+    - Baked\PC_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\PC_Diffuse.png
+    - Baked\PC_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\PC_Rough.png
+    - Baked\PC_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Downloads\Mobile Devices\IMG_20261123_150321.jpg
+    - Downloads\Mobile Devices\IMG_20261123_150321.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at model\model\YS97.jpg
+    - model\model\YS97.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_Normal.png
+    - Baked\Floor_Main_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_diffuse.png
+    - Baked\Floor_Main_diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_Rough.png
+    - Baked\Floor_Main_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_Normal.png
+    - Baked\Chair2_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_diffuse.png
+    - Baked\Chair2_diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Chair2_Rough.png
+    - Baked\Chair2_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at model\model\transparent-mesh-wire-6.png
+    - model\model\transparent-mesh-wire-6.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_Top_Normal.png
+    - Baked\Floor_Main_Top_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_Top_Diffuse.png
+    - Baked\Floor_Main_Top_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Floor_Main_Top_Rough.png
+    - Baked\Floor_Main_Top_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Project\Blender\textures\photo-ground-texture-pattern.jpg
+    - Project\Blender\textures\photo-ground-texture-pattern.jpg
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Texture Front_Diffuse.png
+    - Baked\Texture Front_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Texture Front_Rough.png
+    - Baked\Texture Front_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Projector_Normal.png
+    - Baked\Projector_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Projector_Diffuse.png
+    - Baked\Projector_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Projector_Rough.png
+    - Baked\Projector_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Program Files (x86)\Steam\steamapps\common\Blender
+    - Program Files (x86)\Steam\steamapps\common\Blender
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Normal.png
+    - Baked\Table1_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Diffuse.png
+    - Baked\Table1_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table1_Rough.png
+    - Baked\Table1_Rough.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Normal.png
+    - Baked\Table2_Normal.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Diffuse.png
+    - Baked\Table2_Diffuse.png
+  - type: 0
+    code: 43
+    messages:
+    - Couldn't load texture at Baked\Table2_Rough.png
+    - Baked\Table2_Rough.png
+  - type: 0
+    code: 45
+    messages:
+    - 1
+  - type: 0
+    code: 45
+    messages:
+    - 2
+  - type: 0
+    code: 45
+    messages:
+    - 0
+  - type: 0
+    code: 45
+    messages:
+    - 4
+  - type: 0
+    code: 45
+    messages:
+    - 5
+  - type: 0
+    code: 45
+    messages:
+    - 3
+  - type: 0
+    code: 45
+    messages:
+    - 6
+  - type: 0
+    code: 45
+    messages:
+    - 9
+  - type: 0
+    code: 45
+    messages:
+    - 10
+  - type: 0
+    code: 45
+    messages:
+    - 8
+  - type: 0
+    code: 45
+    messages:
+    - 7
+  - type: 0
+    code: 45
+    messages:
+    - 12
+  - type: 0
+    code: 45
+    messages:
+    - 13
+  - type: 0
+    code: 45
+    messages:
+    - 11
+  - type: 0
+    code: 45
+    messages:
+    - 15
+  - type: 0
+    code: 45
+    messages:
+    - 14
+  - type: 0
+    code: 45
+    messages:
+    - 17
+  - type: 0
+    code: 45
+    messages:
+    - 18
+  - type: 0
+    code: 45
+    messages:
+    - 16
+  - type: 0
+    code: 45
+    messages:
+    - 20
+  - type: 0
+    code: 45
+    messages:
+    - 21
+  - type: 0
+    code: 45
+    messages:
+    - 19
+  - type: 0
+    code: 45
+    messages:
+    - 23
+  - type: 0
+    code: 45
+    messages:
+    - 24
+  - type: 0
+    code: 45
+    messages:
+    - 22
+  - type: 0
+    code: 45
+    messages:
+    - 25
+  - type: 0
+    code: 45
+    messages:
+    - 26
+  - type: 0
+    code: 45
+    messages:
+    - 28
+  - type: 0
+    code: 45
+    messages:
+    - 29
+  - type: 0
+    code: 45
+    messages:
+    - 27
+  - type: 0
+    code: 45
+    messages:
+    - 30
+  - type: 0
+    code: 45
+    messages:
+    - 31
+  - type: 0
+    code: 45
+    messages:
+    - 32
+  - type: 0
+    code: 45
+    messages:
+    - 33
+  - type: 0
+    code: 45
+    messages:
+    - 34
+  - type: 0
+    code: 45
+    messages:
+    - 35
+  - type: 0
+    code: 45
+    messages:
+    - 37
+  - type: 0
+    code: 45
+    messages:
+    - 38
+  - type: 0
+    code: 45
+    messages:
+    - 36
+  - type: 0
+    code: 45
+    messages:
+    - 40
+  - type: 0
+    code: 45
+    messages:
+    - 41
+  - type: 0
+    code: 45
+    messages:
+    - 39
+  - type: 0
+    code: 45
+    messages:
+    - 43
+  - type: 0
+    code: 45
+    messages:
+    - 44
+  - type: 0
+    code: 45
+    messages:
+    - 42
+  - type: 0
+    code: 45
+    messages:
+    - 45
+  - type: 0
+    code: 45
+    messages:
+    - 47
+  - type: 0
+    code: 45
+    messages:
+    - 48
+  - type: 0
+    code: 45
+    messages:
+    - 46
+  - type: 0
+    code: 45
+    messages:
+    - 49
+  - type: 0
+    code: 45
+    messages:
+    - 50
+  - type: 0
+    code: 45
+    messages:
+    - 51
+  - type: 0
+    code: 45
+    messages:
+    - 53
+  - type: 0
+    code: 45
+    messages:
+    - 54
+  - type: 0
+    code: 45
+    messages:
+    - 52
+  - type: 0
+    code: 45
+    messages:
+    - 56
+  - type: 0
+    code: 45
+    messages:
+    - 57
+  - type: 0
+    code: 45
+    messages:
+    - 55
+  - type: 0
+    code: 45
+    messages:
+    - 58
+  - type: 0
+    code: 45
+    messages:
+    - 60
+  - type: 0
+    code: 45
+    messages:
+    - 61
+  - type: 0
+    code: 45
+    messages:
+    - 59
+  - type: 0
+    code: 45
+    messages:
+    - 62
+  - type: 0
+    code: 45
+    messages:
+    - 63
+  - type: 0
+    code: 45
+    messages:
+    - 64
+  - type: 0
+    code: 45
+    messages:
+    - 66
+  - type: 0
+    code: 45
+    messages:
+    - 67
+  - type: 0
+    code: 45
+    messages:
+    - 65
+  - type: 0
+    code: 45
+    messages:
+    - 69
+  - type: 0
+    code: 45
+    messages:
+    - 70
+  - type: 0
+    code: 45
+    messages:
+    - 68
+  - type: 0
+    code: 45
+    messages:
+    - 72
+  - type: 0
+    code: 45
+    messages:
+    - 73
+  - type: 0
+    code: 45
+    messages:
+    - 71
+  - type: 0
+    code: 45
+    messages:
+    - 75
+  - type: 0
+    code: 45
+    messages:
+    - 76
+  - type: 0
+    code: 45
+    messages:
+    - 74
