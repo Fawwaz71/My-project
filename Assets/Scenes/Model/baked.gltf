@@ -2260,7 +2260,7 @@
 			],
 			"extensions":{
 				"KHR_materials_emissive_strength":{
-					"emissiveStrength":0.5
+					"emissiveStrength":75
 				}
 			},
 			"name":"light",
