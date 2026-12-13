@@ -1,20 +1,23 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
-// Toggled with E through PlayerInteractor. Needs a Collider (the switch Cube has a BoxCollider).
-public class RoomLightSwitch : MonoBehaviour, IInteractable
+public class RoomLightSwitch : MonoBehaviour
 {
+    [SerializeField] private Transform player;
     [SerializeField] private Light[] roomLights;
+    [SerializeField, Min(0.1f)] private float interactionDistance = 2f;
 
-    public string Prompt => LightsOn ? "Turn off lights" : "Turn on lights";
-
-    private bool LightsOn => roomLights.Length > 0 && roomLights[0] != null && roomLights[0].enabled;
-
-    public void Interact(PlayerInteractor interactor)
+    private void Update()
     {
-        foreach (Light light in roomLights)
-        {
-            if (light != null)
-                light.enabled = !light.enabled;
-        }
+        var keys = Keyboard.current;
+        if (keys == null || !keys.eKey.wasPressedThisFrame) return;
+        if (player == null || roomLights.Length == 0) return;
+
+        Vector3 offset = player.position - transform.position;
+        if (offset.sqrMagnitude > interactionDistance * interactionDistance) return;
+
+        bool turnOn = !roomLights[0].enabled;
+        foreach (Light lamp in roomLights)
+            lamp.enabled = turnOn;
     }
 }
