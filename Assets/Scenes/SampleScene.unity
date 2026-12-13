@@ -1398,9 +1398,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DayNightCycle
   secondsPerDay: 1440
   startHour: 12
-  dayIntensity: 10
+  dayIntensity: 6
   dayAmbient: {r: 0.55, g: 0.58, b: 0.65, a: 1}
-  nightAmbient: {r: 0, g: 0, b: 0, a: 1}
+  nightAmbient: {r: 0.30980393, g: 0.28627452, b: 0.2627451, a: 1}
 --- !u!1 &306228110
 GameObject:
   m_ObjectHideFlags: 0
@@ -4164,8 +4164,8 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
+  m_RenderPostProcessing: 1
+  m_Antialiasing: 2
   m_AntialiasingQuality: 2
   m_StopNaN: 0
   m_Dithering: 0
