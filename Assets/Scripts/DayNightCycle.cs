@@ -14,6 +14,8 @@ public class DayNightCycle : MonoBehaviour
     private float hour;
     private float yaw;
 
+    public float CurrentHour => hour;
+
     private void Start()
     {
         sun = GetComponent<Light>();
@@ -39,4 +41,4 @@ public class DayNightCycle : MonoBehaviour
         sun.intensity = dayIntensity * daylight;
         RenderSettings.ambientLight = Color.Lerp(nightAmbient, dayAmbient, daylight);
     }
-}
+}
