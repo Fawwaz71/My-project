@@ -9,7 +9,7 @@ public class RealtimeWallClock : MonoBehaviour
     private const int TextureHeight = 256;
     private const float FaceWidthFactor = 0.94f;
     private const float FaceHeightFactor = 0.84f;
-    private const float SurfaceOffset = 0.001f;
+    private const float SurfaceOffset = 0.01f;
 
     private static readonly int[] SegmentMasks =
     {
@@ -37,6 +37,8 @@ public class RealtimeWallClock : MonoBehaviour
         { 'W', new byte[] { 17, 17, 17, 21, 21, 21, 10 } },
         { 'Y', new byte[] { 17, 17, 10, 4, 4, 4, 4 } }
     };
+
+    [SerializeField] private Material displayMaterialTemplate;
 
     private readonly Color32 backgroundColor = new Color32(3, 3, 5, 255);
     private readonly Color32 digitColor = new Color32(255, 18, 12, 255);
@@ -106,11 +108,22 @@ public class RealtimeWallClock : MonoBehaviour
 
     private bool CreateDisplaySurface(Transform clock, MeshFilter clockMesh)
     {
-        Shader shader = Shader.Find("Universal Render Pipeline/Unlit");
-        if (shader == null)
+        if (displayMaterialTemplate != null)
         {
-            Debug.LogError("RealtimeWallClock requires the URP Unlit shader.", this);
-            return false;
+            displayMaterial = new Material(displayMaterialTemplate);
+        }
+        else
+        {
+            Shader shader = Shader.Find("Universal Render Pipeline/Unlit")
+                          ?? Shader.Find("Unlit/Texture")
+                          ?? Shader.Find("Sprites/Default");
+            if (shader == null)
+            {
+                Debug.LogError("RealtimeWallClock could not find a compatible Unlit shader.", this);
+                return false;
+            }
+
+            displayMaterial = new Material(shader);
         }
 
         displayTexture = new Texture2D(TextureWidth, TextureHeight, TextureFormat.RGBA32, false)
@@ -121,11 +134,9 @@ public class RealtimeWallClock : MonoBehaviour
         };
         pixelBuffer = new Color32[TextureWidth * TextureHeight];
 
-        displayMaterial = new Material(shader)
-        {
-            name = "Runtime Wall Clock Material",
-            renderQueue = (int)RenderQueue.Geometry
-        };
+        displayMaterial.name = "Runtime Wall Clock Material";
+        displayMaterial.renderQueue = (int)RenderQueue.Geometry;
+
         if (displayMaterial.HasProperty("_BaseMap"))
         {
             displayMaterial.SetTexture("_BaseMap", displayTexture);
@@ -136,13 +147,17 @@ public class RealtimeWallClock : MonoBehaviour
         }
         else
         {
-            Debug.LogError("The URP Unlit shader has no supported texture property.", this);
+            Debug.LogError("The display material has no supported texture property.", this);
             return false;
         }
 
         if (displayMaterial.HasProperty("_BaseColor"))
         {
             displayMaterial.SetColor("_BaseColor", Color.white);
+        }
+        else if (displayMaterial.HasProperty("_Color"))
+        {
+            displayMaterial.SetColor("_Color", Color.white);
         }
 
         Bounds meshBounds = clockMesh.sharedMesh.bounds;
@@ -279,19 +294,21 @@ public class RealtimeWallClock : MonoBehaviour
 
         foreach (char character in text)
         {
-            byte[] rows = BitmapGlyphs[character];
-            for (int row = 0; row < rows.Length; row++)
+            if (BitmapGlyphs.TryGetValue(character, out byte[] rows))
             {
-                for (int column = 0; column < glyphWidth; column++)
+                for (int row = 0; row < rows.Length; row++)
                 {
-                    if ((rows[row] & (1 << (glyphWidth - column - 1))) != 0)
+                    for (int column = 0; column < glyphWidth; column++)
                     {
-                        FillRect(
-                            x + column * scaleX,
-                            y + (rows.Length - row - 1) * scaleY,
-                            scaleX,
-                            scaleY,
-                            color);
+                        if ((rows[row] & (1 << (glyphWidth - column - 1))) != 0)
+                        {
+                            FillRect(
+                                x + column * scaleX,
+                                y + (rows.Length - row - 1) * scaleY,
+                                scaleX,
+                                scaleY,
+                                color);
+                        }
                     }
                 }
             }
